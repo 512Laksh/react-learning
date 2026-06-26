@@ -1,0 +1,9 @@
+section {
+  display: flex;
+  justify-content: space-between;
+  margin: 100 100;
+}
+
+button i{
+  margin: auto;
+}
